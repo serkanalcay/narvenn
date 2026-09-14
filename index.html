@@ -1,112 +1,91 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" class="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Narvenn Holding & Group | Web Sitemiz Hazırlanıyor</title>
-  <meta name="description" content="Narvenn Holding & Group web sitemiz yenilenen kurumsal vizyonumuz, ATS (Araç Transfer Sistemi) ve teknoloji yatırımlarımızla çok yakında yayında.">
-  <meta name="keywords" content="Narvenn, Narvenn Holding, ATS, Araç Transfer Sistemi, Kurumsal">
+  <title>Hazırlanıyor - Narvenn</title>
   
-  <!-- Open Graph -->
-  <meta property="og:title" content="Narvenn Holding & Group | Web Sitemiz Hazırlanıyor">
-  <meta property="og:description" content="Yenilenen kurumsal yüzümüz ve yüksek teknoloji yatırımlarımızla çok yakında hizmetinizdeyiz.">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
   
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💎</text></svg>">
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              gold: '#c5a059',
+              goldLight: '#e4ca8c',
+              goldDark: '#937435',
+            },
+            surface: {
+              DEFAULT: '#121316',
+              darker: '#090a0c',
+              card: '#18191d',
+              border: '#27282e'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Cinzel"', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
   
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  
-  <!-- Main CSS -->
-  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body {
+      background-color: #0d0e11;
+      color: #f3f4f6;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #f5ecd5 0%, #d4af37 50%, #9a7828 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .subtle-grid {
+      background-size: 60px 60px;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+    }
+    .glow-effect {
+      box-shadow: 0 0 100px -20px rgba(197, 160, 89, 0.15);
+    }
+  </style>
 </head>
-<body>
+<body class="min-h-screen relative flex flex-col justify-between items-center overflow-hidden subtle-grid selection:bg-[#c5a059]/30 selection:text-white" style="background: linear-gradient(rgba(13, 14, 17, 0.2) 0%, rgba(13, 14, 17, 0.15) 45%, rgba(13, 14, 17, 0.7) 70%, rgba(13, 14, 17, 0.95) 100%), url('assets/images/narvenn_logo_wall.jpg') center top / cover no-repeat fixed;">
 
-  <!-- Fullscreen Wall Logo Background with Dark Vignette -->
-  <div class="bg-fullscreen"></div>
+  <!-- Ambient Light Orbs -->
+  <div class="pointer-events-none absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[350px] bg-gradient-to-b from-[#c5a059]/10 via-[#c5a059]/5 to-transparent blur-[120px] rounded-full"></div>
+  <div class="pointer-events-none absolute -bottom-32 left-1/2 -translate-x-1/2 w-[800px] h-[300px] bg-[#c5a059]/5 blur-[140px] rounded-full"></div>
 
-  <!-- Page Content Wrapper -->
-  <div class="coming-soon-wrapper">
-
-    <!-- Header Logo -->
-    <header>
-      <div class="header-brand">
-        <div class="brand-icon">
-          <i class="fa-solid fa-gem"></i>
-        </div>
-        <div class="brand-text">
-          <span class="brand-title">NARVENN</span>
-          <span class="brand-subtitle">HOLDING & GROUP</span>
-        </div>
-      </div>
-    </header>
-
-    <!-- Center Corporate Notice Card -->
-    <main class="corporate-card">
-      <div class="badge-tag">
-        <i class="fa-solid fa-clock-rotate-left"></i> KURUMSAL BİLDİRİM
-      </div>
-
-      <h1 class="card-title">
-        WEB SİTEMİZ ŞU ANDA <br>
-        <span class="gradient-gold">HAZIRLANIYOR</span>
-      </h1>
-
-      <p class="card-desc">
-        Sürdürülebilir teknoloji vizyonumuz, akıllı lojistik çözümlerimiz <strong>ATS (Araç Transfer Sistemi)</strong> ve yenilikçi iştiraklerimizle hazırlanan yeni dijital yüzümüz çok yakında hizmetinizde olacaktır.
-      </p>
-
-      <div class="progress-container">
-        <div class="progress-fill"></div>
-        <div class="progress-info">
-          <span>Sistem Hazırlığı</span>
-          <span>%90 Tamamlandı</span>
-        </div>
-      </div>
-
-      <button id="openContactModal" class="btn-primary">
-        <i class="fa-regular fa-paper-plane"></i> Kurumsal İletişim
-      </button>
-
-      <div class="quick-contacts">
-        <a href="mailto:info@narvenn.com" class="contact-chip">
-          <i class="fa-solid fa-envelope"></i> info@narvenn.com
-        </a>
-        <a href="tel:+902128000000" class="contact-chip">
-          <i class="fa-solid fa-phone"></i> +90 (212) 800 00 00
-        </a>
-        <span class="contact-chip">
-          <i class="fa-solid fa-location-dot"></i> Maslak, İstanbul
-        </span>
-      </div>
-    </main>
-
-    <!-- Footer Note -->
-    <footer class="footer-note">
-      &copy; 2026 Narvenn Holding & Group. Tüm Hakları Saklıdır.
-    </footer>
-
-  </div>
-
-  <!-- Contact Modal -->
-  <div id="contactModal" class="modal-backdrop">
-    <div class="modal-content">
-      <button class="modal-close" id="closeContactModal" aria-label="Kapat"><i class="fa-solid fa-xmark"></i></button>
-      <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; font-family: var(--font-heading);">Kurumsal İletişim</h3>
-      <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.5rem;">Talebinizi iletmek için formu doldurabilirsiniz.</p>
-      
-      <form id="directContactForm">
-        <input type="text" class="form-input" placeholder="Ad Soyad / Firma Adı" required>
-        <input type="email" class="form-input" placeholder="E-Posta Adresiniz" required>
-        <textarea class="form-input" rows="3" placeholder="Mesajınız..." required></textarea>
-        <button type="submit" class="btn-primary" style="width: 100%;">
-          <i class="fa-solid fa-paper-plane"></i> Gönder
-        </button>
-      </form>
+  <!-- Central "Hazırlanıyor" Card -->
+  <main class="w-full max-w-3xl mx-auto px-6 pb-16 pt-[48vh] flex flex-col items-center text-center z-10">
+    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#141519]/80 border border-[#c5a059]/30 backdrop-blur-md mb-5 shadow-2xl">
+      <span class="inline-block w-2 h-2 rounded-full bg-[#c5a059] animate-pulse"></span>
+      <span class="text-xs tracking-[0.25em] uppercase font-semibold text-[#c5a059]">Çok Yakında</span>
     </div>
-  </div>
+    
+    <h1 class="text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white mb-4 drop-shadow-lg">
+      Web Sitemiz <span class="gold-gradient-text">Hazırlanıyor.</span>
+    </h1>
+    
+    <p class="text-sm sm:text-lg text-neutral-300 font-light max-w-lg mx-auto leading-relaxed drop-shadow">
+      Narvenn yakında yeni dijital deneyimiyle yayında.
+    </p>
+  </main>
 
-  <!-- App Script -->
-  <script src="js/app.js"></script>
 </body>
 </html>
