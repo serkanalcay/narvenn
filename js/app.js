@@ -3,6 +3,7 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
+  initMaintenanceOverlay();
   initNavbarScroll();
   initMobileDrawer();
   initTabSwitchers();
@@ -11,6 +12,41 @@ document.addEventListener('DOMContentLoaded', () => {
   initContactForm();
   initStatsCounter();
 });
+
+/* 0. Maintenance / Coming Soon Overlay Handler */
+function initMaintenanceOverlay() {
+  const overlay = document.getElementById('maintenanceOverlay');
+  const previewBtn = document.getElementById('toggleSitePreview');
+  const reopenBtn = document.getElementById('reopenMaintenanceBtn');
+  const contactBtn = document.getElementById('openContactFromMaint');
+
+  if (!overlay) return;
+
+  if (previewBtn) {
+    previewBtn.addEventListener('click', () => {
+      overlay.classList.add('hidden');
+      if (reopenBtn) reopenBtn.style.display = 'flex';
+    });
+  }
+
+  if (reopenBtn) {
+    reopenBtn.addEventListener('click', () => {
+      overlay.classList.remove('hidden');
+      reopenBtn.style.display = 'none';
+    });
+  }
+
+  if (contactBtn) {
+    contactBtn.addEventListener('click', () => {
+      overlay.classList.add('hidden');
+      if (reopenBtn) reopenBtn.style.display = 'flex';
+      const contactSection = document.getElementById('contact');
+      if (contactSection) {
+        contactSection.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  }
+}
 
 /* 1. Navbar Scroll Effect */
 function initNavbarScroll() {

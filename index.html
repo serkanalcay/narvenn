@@ -24,6 +24,44 @@
 </head>
 <body>
 
+  <!-- Fullscreen Maintenance / Coming Soon Overlay -->
+  <div id="maintenanceOverlay" class="maintenance-overlay">
+    <div class="maintenance-card">
+      <div class="maintenance-badge">
+        <i class="fa-solid fa-screwdriver-wrench"></i> NARVENN HOLDING & GROUP
+      </div>
+      <h1 class="maintenance-title">
+        YENİ WEB SİTEMİZ <br>
+        <span class="gradient-gold-text">ÇOK YAKINDA YAYINDA</span>
+      </h1>
+      <p class="maintenance-desc">
+        Sürdürülebilir teknoloji vizyonumuz, akıllı lojistik platformumuz <strong>ATS (Araç Transfer Sistemi)</strong> ve yenilikçi iştiraklerimizle hazırlanan yeni dijital yüzümüz çok yakında hizmetinizde olacaktır.
+      </p>
+
+      <div class="maintenance-progress-wrapper">
+        <div class="maintenance-progress-bar"></div>
+        <div class="maintenance-progress-text">
+          <span>Geliştirme Süreci</span>
+          <span>%88 Tamamlandı</span>
+        </div>
+      </div>
+
+      <div class="maintenance-actions">
+        <button id="openContactFromMaint" class="btn btn-gold">
+          <i class="fa-regular fa-paper-plane"></i> Kurumsal İletişim
+        </button>
+        <button id="toggleSitePreview" class="btn btn-secondary">
+          <i class="fa-solid fa-eye"></i> Canlı Siteyi Önizle
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Banner to Re-open Maintenance View when browsing -->
+  <button id="reopenMaintenanceBtn" class="preview-mode-banner" style="display: none;">
+    <i class="fa-solid fa-lock"></i> "Hazırlanıyor" Ekranına Dön
+  </button>
+
   <!-- Ambient Glow Background Effects -->
   <div class="ambient-glow glow-1"></div>
   <div class="ambient-glow glow-2"></div>
