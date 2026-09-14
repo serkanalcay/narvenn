@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Narvenn Thermal Resort & Spa | Bolu Termal Kasaba & Lüks Konaklama</title>
-  <meta name="description" content="Narvenn Thermal Resort & Spa - Doğanın kalbinde şifalı termal sular, lüks villalar, spa & wellness ayrıcalıkları ile unutulmaz bir konaklama tecrübesi.">
-  <meta name="keywords" content="Narvenn, Termal Otel, Bolu Termal, Lüks Villa, Spa Wellness, Devremülk, Şifalı Su">
+  <title>Narvenn Holding | Şirketler Grubu, Vizyon, Tüzük ve Markalarımız</title>
+  <meta name="description" content="Narvenn Holding - Kurumsal şirket profili, misyon ve vizyonumuz, şirket tüzüğümüz, yönetim ilkelerimiz ve ATS başta olmak üzere marka portföyümüz.">
+  <meta name="keywords" content="Narvenn, Narvenn Holding, Şirket Tüzüğü, Misyon Vizyon, ATS, Araç Transfer Sistemi, Markalarımız, Kurumsal">
   
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>">
   
   <!-- Font Awesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -22,20 +22,25 @@
   <header class="header">
     <div class="container nav-wrapper">
       <a href="#" class="brand-logo">
-        <i class="fa-solid fa-leaf" style="color: var(--accent-gold);"></i> NARVENN<span>.</span>
+        <i class="fa-solid fa-building-columns" style="color: var(--accent-gold);"></i> 
+        <div>
+          NARVENN<span>.</span>
+          <span class="brand-subtext">HOLDING & GROUP</span>
+        </div>
       </a>
       
       <ul class="nav-links">
         <li><a href="#hero" class="active">Ana Sayfa</a></li>
-        <li><a href="#about">Hakkımızda</a></li>
-        <li><a href="#villas">Villalar & Süitler</a></li>
-        <li><a href="#spa">Termal & Spa</a></li>
+        <li><a href="#about">Kurumsal</a></li>
+        <li><a href="#mission">Misyon & Vizyon</a></li>
+        <li><a href="#charter">Şirket Tüzüğü</a></li>
+        <li><a href="#brands">Markalarımız</a></li>
         <li><a href="#contact">İletişim</a></li>
       </ul>
 
       <div style="display: flex; align-items: center; gap: 1rem;">
-        <a href="#reservation" class="btn-primary open-modal-btn">
-          <i class="fa-regular fa-calendar-check"></i> Rezervasyon Yap
+        <a href="#contact" class="btn-primary open-contact-modal">
+          <i class="fa-regular fa-paper-plane"></i> Kurumsal İletişim
         </a>
         <button class="mobile-toggle" aria-label="Menü Aç">
           <i class="fa-solid fa-bars"></i>
@@ -48,42 +53,20 @@
   <section id="hero" class="hero">
     <div class="hero-content">
       <div class="hero-badge">
-        <i class="fa-solid fa-gem"></i> Bolu'nun En Prestijli Termal Yaşam Merkezi
+        <i class="fa-solid fa-shield-halved"></i> Narvenn Şirketler Grubu
       </div>
-      <h1 class="hero-title">Doğanın Kalbinde <span>Şifa ve Lüksün</span> Buluşma Noktası</h1>
+      <h1 class="hero-title">Geleceğe Değer Katan <span>Yenilikçi Yatırımlar</span> ve Markalar</h1>
       <p class="hero-description">
-        Çam ormanlarının ortasında, zengin mineralli termal kaynaklar, VIP wellness suitleri ve kişiye özel lüks konaklama ayrıcalıkları narvenn.com ile sizleri bekliyor.
+        Narvenn Holding; mobilite teknolojilerinden gayrimenkule, turizmden dijital dönüşüme kadar geniş bir alanda sürdürülebilir büyüme, güçlü kurumsal tüzük ve vizyoner liderlikle yarınları inşa ediyor.
       </p>
 
-      <!-- Booking Bar -->
-      <div class="booking-bar">
-        <div class="booking-field">
-          <label><i class="fa-regular fa-calendar"></i> Giriş Tarihi</label>
-          <input type="date" value="2026-10-01">
-        </div>
-        <div class="booking-field">
-          <label><i class="fa-regular fa-calendar"></i> Çıkış Tarihi</label>
-          <input type="date" value="2026-10-05">
-        </div>
-        <div class="booking-field">
-          <label><i class="fa-solid fa-users"></i> Misafir Sayısı</label>
-          <select>
-            <option>2 Yetişkin, 0 Çocuk</option>
-            <option>2 Yetişkin, 1 Çocuk</option>
-            <option>4 Yetişkin (Aile Süiti)</option>
-          </select>
-        </div>
-        <div class="booking-field">
-          <label><i class="fa-solid fa-bed"></i> Konaklama Tipi</label>
-          <select>
-            <option>Termal Manzaralı Süit</option>
-            <option>Orman Villası (2+1)</option>
-            <option>VIP Penthouse Spa</option>
-          </select>
-        </div>
-        <button id="searchBtn" class="btn-primary" style="height: 100%;">
-          <i class="fa-solid fa-magnifying-glass"></i> Odaları İncele
-        </button>
+      <div class="hero-actions">
+        <a href="#brands" class="btn-primary">
+          <i class="fa-solid fa-cubes"></i> Markalarımızı Keşfedin
+        </a>
+        <a href="#charter" class="btn-outline open-charter-modal">
+          <i class="fa-solid fa-file-contract"></i> Şirket Tüzüğümüz
+        </a>
       </div>
     </div>
   </section>
@@ -93,30 +76,29 @@
     <div class="container">
       <div class="grid-2">
         <div>
-          <span style="color: var(--accent-gold); font-weight: 700; text-transform: uppercase; letter-spacing: 2px; font-size: 0.85rem;">Eşsiz Bir Deneyim</span>
-          <h2 class="section-title" style="text-align: left; margin-top: 0.5rem;">Sağlık, Huzur ve Konforun Harmanlandığı Dünya</h2>
+          <span style="color: var(--accent-gold); font-weight: 700; text-transform: uppercase; letter-spacing: 2px; font-size: 0.85rem;">Kurumsal Profil</span>
+          <h2 class="section-title" style="text-align: left; margin-top: 0.5rem;">Narvenn Holding Hakkında</h2>
           <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 1.05rem;">
-            Narvenn Thermal Resort, yeryüzünün yüzlerce metre altından süzülüp gelen şifalı kaplıca sularını modern mimari ve 5 yıldızlı otel konforu ile buluşturuyor. Yılın 365 günü doğanın eşsiz renkleri eşliğinde ruhunuzu dinlendirin.
+            Narvenn Holding, yenilikçi yaklaşımı ve sağlam finansal yapısıyla ulusal ve uluslararası pazarlarda stratejik yatırımlar gerçekleştiren bir şirketler grubudur. 
           </p>
-          <ul class="feature-list">
-            <li><i class="fa-solid fa-circle-check"></i> 42°C Doğal Mineralli Sağlık Kaplıcaları</li>
-            <li><i class="fa-solid fa-circle-check"></i> Özel Açık/Kapalı Termal Sonsuzluk Havuzları</li>
-            <li><i class="fa-solid fa-circle-check"></i> Kişiye Özel VIP Spa ve Türk Hamamı Konseptleri</li>
-            <li><i class="fa-solid fa-circle-check"></i> Organik Gurme Mutfak ve A la Carte Restoranlar</li>
-          </ul>
-          <a href="#villas" class="btn-outline" style="margin-top: 1rem;">
-            Keşfetmeye Başlayın <i class="fa-solid fa-arrow-right"></i>
-          </a>
+          <p style="color: var(--text-secondary); margin-bottom: 1.8rem;">
+            Grubumuz bünyesindeki markalar; akıllı ulaşım sistemlerinden lüks yaşam alanlarına kadar geniş bir yelpazede yüksek standartlı hizmetler sunarak sektör standardını belirlemektedir.
+          </p>
+          <div style="display: flex; gap: 1.5rem;">
+            <a href="#mission" class="btn-outline">
+              Misyon & Vizyon <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
         </div>
         <div>
-          <div class="highlight-box">
-            <img src="assets/images/spa.jpg" alt="Narvenn Spa & Wellness" style="width: 100%; border-radius: 12px; height: 320px; object-fit: cover; border: 1px solid var(--glass-border);">
-            <div style="margin-top: 1.5rem; display: flex; align-items: center; justify-content: space-between;">
+          <div class="highlight-box" style="background: rgba(18, 24, 38, 0.8); border: 1px solid var(--border-color); padding: 1.5rem; border-radius: 20px;">
+            <img src="assets/images/mission.jpg" alt="Narvenn Yönetim Kurulu" style="width: 100%; border-radius: 12px; height: 340px; object-fit: cover; border: 1px solid var(--glass-border);">
+            <div style="margin-top: 1.2rem; display: flex; align-items: center; justify-content: space-between;">
               <div>
-                <h4 style="font-size: 1.2rem; color: var(--text-primary);">Dünya Standartlarında Spa</h4>
-                <p style="color: var(--text-muted); font-size: 0.9rem;">Uzman terapistler ile yenilenme seansları</p>
+                <h4 style="font-size: 1.15rem; color: var(--text-primary);">Stratejik Yönetim & Yönetim Kurulu</h4>
+                <p style="color: var(--text-muted); font-size: 0.88rem;">Etkin kurumsal yönetim ilkeleri ile sürdürülebilir büyüme</p>
               </div>
-              <span style="color: var(--accent-gold); font-size: 1.4rem;"><i class="fa-solid fa-spa"></i></span>
+              <span style="color: var(--accent-gold); font-size: 1.4rem;"><i class="fa-solid fa-award"></i></span>
             </div>
           </div>
         </div>
@@ -125,76 +107,148 @@
       <!-- Stats Bar -->
       <div class="stats-bar">
         <div>
-          <div class="stat-number">45.000m²</div>
-          <div class="stat-label">Doğal Tesis Alanı</div>
+          <div class="stat-number">100%</div>
+          <div class="stat-label">Kurumsal Şeffaflık</div>
         </div>
         <div>
-          <div class="stat-number">42°C</div>
-          <div class="stat-label">Doğal Termal Su Sıcaklığı</div>
+          <div class="stat-number">5+</div>
+          <div class="stat-label">Stratejik İş Kolu & Marka</div>
         </div>
         <div>
-          <div class="stat-number">98%</div>
-          <div class="stat-label">Misafir Memnuniyeti</div>
+          <div class="stat-number">500+</div>
+          <div class="stat-label">Nitelikli İnsan Kaynağı</div>
         </div>
         <div>
-          <div class="stat-number">12</div>
-          <div class="stat-label">Farklı Süit & Villa Tipi</div>
+          <div class="stat-number">2026</div>
+          <div class="stat-label">Dijital Dönüşüm Hedefleri</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Accommodations Section -->
-  <section id="villas" class="section" style="background: rgba(255, 255, 255, 0.01); border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border);">
+  <!-- Mission & Vision Section -->
+  <section id="mission" class="section" style="background: rgba(255, 255, 255, 0.01); border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border);">
     <div class="container">
-      <h2 class="section-title">Ayrıcalıklı Konaklama Seçenekleri</h2>
-      <p class="section-subtitle">Sizin ve ailenizin konforu için en ince detayına kadar tasarlanmış doğa manzaralı yaşam alanları.</p>
+      <h2 class="section-title">Misyon ve Vizyonumuz</h2>
+      <p class="section-subtitle">Geleceğe yön veren temel değerlerimiz ve stratejik rotamız.</p>
+
+      <div class="grid-2">
+        <div class="mv-box">
+          <div class="mv-icon"><i class="fa-solid fa-compass"></i></div>
+          <h3 style="font-size: 1.8rem; margin-bottom: 1rem; color: var(--accent-gold);">Misyonumuz</h3>
+          <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7;">
+            Faaliyet gösterdiğimiz tüm sektörlerde en ileri teknolojiyi, yüksek kalite standartlarını ve sürdürülebilir yönetim modellerini benimseyerek müşteri, çalışan ve tüm paydaşlarımıza maksimum katma değer sunmaktır.
+          </p>
+        </div>
+
+        <div class="mv-box">
+          <div class="mv-icon"><i class="fa-solid fa-eye"></i></div>
+          <h3 style="font-size: 1.8rem; margin-bottom: 1rem; color: var(--accent-gold);">Vizyonumuz</h3>
+          <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7;">
+            Yerel ve küresel ölçekte yenilikçi projeleri hayata geçiren, teknolojik dönüşüme öncülük eden, kurumsal tüzüğü ve etik değerleriyle tanınan lider ve saygın bir holding olmaktır.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Corporate Governance / Charter Section -->
+  <section id="charter" class="section">
+    <div class="container">
+      <h2 class="section-title">Şirket Tüzüğü ve Yönetim İlkeleri</h2>
+      <p class="section-subtitle">Narvenn Holding kurumsal yönetim tüzüğü, etik ilkeler, şeffaflık ve sorumluluk esaslarına dayanır.</p>
+
+      <div class="charter-grid">
+        <div class="charter-item">
+          <div class="charter-num">01</div>
+          <h4 style="font-size: 1.1rem; color: var(--text-primary); margin-bottom: 0.5rem;">Şeffaflık ve Etik</h4>
+          <p style="color: var(--text-secondary); font-size: 0.9rem;">Tüm iş süreçlerinde, mali tablolarda ve ortaklık yapılarında tam şeffaflık ve uluslararası etik kurallara uyum.</p>
+        </div>
+
+        <div class="charter-item">
+          <div class="charter-num">02</div>
+          <h4 style="font-size: 1.1rem; color: var(--text-primary); margin-bottom: 0.5rem;">Sürdürülebilir Büyüme</h4>
+          <p style="color: var(--text-secondary); font-size: 0.9rem;">Çevreye duyarlı, toplumsal katkıyı göz gözeten ve uzun vadeli yatırım değerini artıran stratejik kararlar.</p>
+        </div>
+
+        <div class="charter-item">
+          <div class="charter-num">03</div>
+          <h4 style="font-size: 1.1rem; color: var(--text-primary); margin-bottom: 0.5rem;">İnovasyon ve Ar-Ge</h4>
+          <p style="color: var(--text-secondary); font-size: 0.9rem;">Teknolojik dönüşüm, dijital altyapı ve Ar-Ge projelerine düzenli yatırım ve destek.</p>
+        </div>
+
+        <div class="charter-item">
+          <div class="charter-num">04</div>
+          <h4 style="font-size: 1.1rem; color: var(--text-primary); margin-bottom: 0.5rem;">Paydaş Hakları</h4>
+          <p style="color: var(--text-secondary); font-size: 0.9rem;">Yatırımcıların, çalışanların ve iş ortaklarının haklarının korunması ve adil yönetim anlayışı.</p>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 3rem;">
+        <button class="btn-outline open-charter-modal">
+          <i class="fa-solid fa-scroll"></i> Tam Şirket Tüzüğünü İnceleyin
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands Portfolio Section -->
+  <section id="brands" class="section" style="background: rgba(255, 255, 255, 0.01); border-top: 1px solid var(--glass-border);">
+    <div class="container">
+      <h2 class="section-title">Markalarımız ve İştiraklerimiz</h2>
+      <p class="section-subtitle">Narvenn Şirketler Grubu şemsiyesi altında yer alan yenilikçi markalarımız.</p>
 
       <div class="grid-3">
-        <!-- Card 1 -->
+        <!-- Brand 1: ATS -->
         <div class="card">
           <div class="card-img-wrapper">
-            <img src="assets/images/suite.jpg" alt="Thermal VIP Suite">
-            <span class="card-tag">Çok Satan</span>
+            <img src="assets/images/ats_brand.jpg" alt="ATS Araç Transfer Sistemi">
+            <span class="card-tag">Teknoloji & Ulaşım</span>
           </div>
           <div class="card-body">
-            <h3 class="card-title">Deluxe Termal Süit</h3>
-            <p class="card-text">Dairenize özel termal küvet, şömineli oturma alanı ve çam ormanlarına bakan panoramik balkon.</p>
-            <div class="card-footer">
-              <div class="card-price">₺4.500 <span>/ gece</span></div>
-              <a href="#reservation" class="btn-outline open-modal-btn" style="padding: 0.4rem 1rem; font-size: 0.8rem;">Kirala</a>
+            <h3 class="card-title"><i class="fa-solid fa-car-side" style="color: var(--accent-gold);"></i> ATS (Araç & Sürücü Takip)</h3>
+            <p class="card-text">
+              Kurumsal filo yönetimi, canlı sürücü takibi, otomatik transfer planlama ve gelişmiş yönlendirme paneli sunan akıllı ulaşım teknolojileri platformumuz.
+            </p>
+            <div style="border-top: 1px solid var(--glass-border); padding-top: 1rem; display: flex; justify-content: space-between; align-items: center;">
+              <span style="font-size: 0.85rem; color: var(--accent-teal); font-weight: 600;"><i class="fa-solid fa-check"></i> Aktif Kullanımda</span>
+              <a href="../ats/admin-panel.html" target="_blank" class="btn-outline" style="padding: 0.4rem 1rem; font-size: 0.8rem;">ATS Panel Aç <i class="fa-solid fa-external-link"></i></a>
             </div>
           </div>
         </div>
 
-        <!-- Card 2 -->
+        <!-- Brand 2: Narvenn Resort -->
         <div class="card">
           <div class="card-img-wrapper">
-            <img src="assets/images/hero.jpg" alt="Forest Villa">
-            <span class="card-tag">VIP Villa</span>
+            <img src="assets/images/hero.jpg" alt="Narvenn Thermal Resort">
+            <span class="card-tag">Turizm & Gayrimenkul</span>
           </div>
           <div class="card-body">
-            <h3 class="card-title">Müstakil Orman Villası (2+1)</h3>
-            <p class="card-text">Geniş bahçe alanı, özel jakuzili termal havuz ve 6 kişiye kadar konaklama kapasitesi.</p>
-            <div class="card-footer">
-              <div class="card-price">₺8.200 <span>/ gece</span></div>
-              <a href="#reservation" class="btn-outline open-modal-btn" style="padding: 0.4rem 1rem; font-size: 0.8rem;">Kirala</a>
+            <h3 class="card-title"><i class="fa-solid fa-hotel" style="color: var(--accent-gold);"></i> Narvenn Thermal & Resort</h3>
+            <p class="card-text">
+              Doğanın kalbinde lüks konaklama, termal spa tesisleri, devremülk yaşam alanları ve 5 yıldızlı tatil standartları sunan turizm markamız.
+            </p>
+            <div style="border-top: 1px solid var(--glass-border); padding-top: 1rem; display: flex; justify-content: space-between; align-items: center;">
+              <span style="font-size: 0.85rem; color: var(--accent-gold); font-weight: 600;"><i class="fa-solid fa-star"></i> Lüks Konaklama</span>
+              <a href="#contact" class="btn-outline open-contact-modal" style="padding: 0.4rem 1rem; font-size: 0.8rem;">Detay Bilgi</a>
             </div>
           </div>
         </div>
 
-        <!-- Card 3 -->
+        <!-- Brand 3: Narvenn Tech -->
         <div class="card">
           <div class="card-img-wrapper">
-            <img src="assets/images/spa.jpg" alt="Penthouse Royal">
-            <span class="card-tag">Lüks Deneyim</span>
+            <img src="assets/images/spa.jpg" alt="Narvenn Digital Tech">
+            <span class="card-tag">Yazılım & Ar-Ge</span>
           </div>
           <div class="card-body">
-            <h3 class="card-title">Royal Penthouse Spa Süit</h3>
-            <p class="card-text">Terasında ısıtmalı termal jakuzi, özel sauna ve 24 saat butler (hizmetkar) servisi.</p>
-            <div class="card-footer">
-              <div class="card-price">₺12.500 <span>/ gece</span></div>
-              <a href="#reservation" class="btn-outline open-modal-btn" style="padding: 0.4rem 1rem; font-size: 0.8rem;">Kirala</a>
+            <h3 class="card-title"><i class="fa-solid fa-laptop-code" style="color: var(--accent-gold);"></i> Narvenn Tech & Cloud</h3>
+            <p class="card-text">
+              Bulut tabanlı veri yönetimi, kurumsal ERP/CRM entegrasyonları ve yeni nesil dijital dönüşüm yazılımları geliştiren teknoloji kanadımız.
+            </p>
+            <div style="border-top: 1px solid var(--glass-border); padding-top: 1rem; display: flex; justify-content: space-between; align-items: center;">
+              <span style="font-size: 0.85rem; color: var(--accent-blue); font-weight: 600;"><i class="fa-solid fa-microchip"></i> Ar-Ge Merkezi</span>
+              <a href="#contact" class="btn-outline open-contact-modal" style="padding: 0.4rem 1rem; font-size: 0.8rem;">Detay Bilgi</a>
             </div>
           </div>
         </div>
@@ -202,124 +256,113 @@
     </div>
   </section>
 
-  <!-- Thermal & Spa Highlights -->
-  <section id="spa" class="section">
-    <div class="container">
-      <div class="grid-2">
-        <div class="highlight-box">
-          <span style="color: var(--accent-teal); font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px;">Şifalı Kaynaklar</span>
-          <h3 style="font-size: 2rem; margin: 0.8rem 0; color: var(--text-primary);">Narvenn Termal Sularının Sağlık Faydaları</h3>
-          <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
-            Kalsiyum, Magnezyum ve Sodyum açısından zenginize edilmiş mineral dengesi ile kas-iskelet rahatsızlıkları, cilt sağlığı ve stres yönetimi üzerinde kanıtlanmış rahatlatıcı etki.
-          </p>
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
-            <div style="background: rgba(255,255,255,0.03); padding: 1rem; border-radius: 8px; border: 1px solid var(--glass-border);">
-              <h4 style="color: var(--accent-gold); margin-bottom: 0.3rem;"><i class="fa-solid fa-hot-tub-person"></i> Hidroterapi</h4>
-              <p style="font-size: 0.85rem; color: var(--text-muted);">Eklem hareketliliği ve kan dolaşımı desteği.</p>
-            </div>
-            <div style="background: rgba(255,255,255,0.03); padding: 1rem; border-radius: 8px; border: 1px solid var(--glass-border);">
-              <h4 style="color: var(--accent-gold); margin-bottom: 0.3rem;"><i class="fa-solid fa-shower"></i> Detoks Masajı</h4>
-              <p style="font-size: 0.85rem; color: var(--text-muted);">Doğal yağlar ile derin doku terapisi.</p>
-            </div>
-          </div>
-        </div>
-
-        <div>
-          <h2 class="section-title" style="text-align: left;">Ruhunuzu ve Bedeninizi Şımartın</h2>
-          <p style="color: var(--text-secondary); margin-bottom: 1.8rem; font-size: 1.05rem;">
-            Narvenn Spa merkezinde uzman masör ve masözler eşliğinde Aromaterapi, Bali Masajı ve Geleneksel Türk Hamamı seansları ile günlük hayatın yorgunluğuna veda edin.
-          </p>
-          <a href="#reservation" class="btn-primary open-modal-btn">
-            <i class="fa-solid fa-calendar-days"></i> Spa Randevusu Alın
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact & Location Footer -->
+  <!-- Footer Section -->
   <footer id="contact" class="footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="#" class="brand-logo">
-            <i class="fa-solid fa-leaf" style="color: var(--accent-gold);"></i> NARVENN<span>.</span>
+            <i class="fa-solid fa-building-columns" style="color: var(--accent-gold);"></i> 
+            <div>NARVENN<span>.</span></div>
           </a>
-          <p>Bolu'nun eşsiz doğasında lüks ve termal sağlığı birleştiren ayrıcalıklı tatil ve konaklama merkezi.</p>
+          <p>Sürdürülebilir büyüme, şeffaf tüzük ilkeleri ve teknolojik yatırımlar ile geleceğe değer katan şirketler grubu.</p>
           <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
-            <a href="#" style="color: var(--text-secondary); font-size: 1.2rem;"><i class="fa-brands fa-instagram"></i></a>
-            <a href="#" style="color: var(--text-secondary); font-size: 1.2rem;"><i class="fa-brands fa-facebook"></i></a>
-            <a href="#" style="color: var(--text-secondary); font-size: 1.2rem;"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#" style="color: var(--text-secondary); font-size: 1.2rem;"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#" style="color: var(--text-secondary); font-size: 1.2rem;"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" style="color: var(--text-secondary); font-size: 1.2rem;"><i class="fa-brands fa-github"></i></a>
           </div>
         </div>
 
         <div>
-          <h4 class="footer-title">Hızlı Bağlantılar</h4>
+          <h4 class="footer-title">Kurumsal</h4>
           <ul class="footer-links">
-            <li><a href="#hero">Ana Sayfa</a></li>
             <li><a href="#about">Hakkımızda</a></li>
-            <li><a href="#villas">Villalar & Daireler</a></li>
-            <li><a href="#spa">Termal Mucize</a></li>
+            <li><a href="#mission">Misyon & Vizyon</a></li>
+            <li><a href="#charter">Şirket Tüzüğü</a></li>
+            <li><a href="#brands">Markalarımız</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-title">Konaklama</h4>
+          <h4 class="footer-title">Markalarımız</h4>
           <ul class="footer-links">
-            <li><a href="#">Termal Süitler</a></li>
-            <li><a href="#">Müstakil Villalar</a></li>
-            <li><a href="#">Devremülk Hizmetleri</a></li>
-            <li><a href="#">VIP Balayı Paketi</a></li>
+            <li><a href="../ats/admin-panel.html" target="_blank">ATS Transfer Sistemi</a></li>
+            <li><a href="#">Narvenn Thermal Resort</a></li>
+            <li><a href="#">Narvenn Tech & Cloud</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-title">İletişim & Konum</h4>
-          <p style="font-size: 0.9rem; margin-bottom: 0.5rem;"><i class="fa-solid fa-location-dot" style="color: var(--accent-gold);"></i> Demirciler Köyü Mevkii, Bolu</p>
-          <p style="font-size: 0.9rem; margin-bottom: 0.5rem;"><i class="fa-solid fa-phone" style="color: var(--accent-gold);"></i> +90 (374) 444 67 86</p>
-          <p style="font-size: 0.9rem;"><i class="fa-solid fa-envelope" style="color: var(--accent-gold);"></i> info@narvenn.com</p>
+          <h4 class="footer-title">Genel Merkez</h4>
+          <p style="font-size: 0.9rem; margin-bottom: 0.5rem;"><i class="fa-solid fa-location-dot" style="color: var(--accent-gold);"></i> Narvenn Plaza, Maslak / İstanbul</p>
+          <p style="font-size: 0.9rem; margin-bottom: 0.5rem;"><i class="fa-solid fa-phone" style="color: var(--accent-gold);"></i> +90 (212) 444 0 999</p>
+          <p style="font-size: 0.9rem;"><i class="fa-solid fa-envelope" style="color: var(--accent-gold);"></i> holding@narvenn.com</p>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <div>© 2026 narvenn.com - Tüm Hakları Saklıdır.</div>
-        <div>Tasarım ve Altyapı: Modern Luxury Web Standards</div>
+        <div>© 2026 narvenn.com - Narvenn Holding A.Ş. Tüm Hakları Saklıdır.</div>
+        <div>Kurumsal Yönetim & Tüzük Standartları</div>
       </div>
     </div>
   </footer>
 
-  <!-- Reservation Modal -->
-  <div id="reservationModal" class="modal">
+  <!-- Contact Modal -->
+  <div id="contactModal" class="modal">
     <div class="modal-content">
       <button class="modal-close">&times;</button>
-      <h3 style="font-family: var(--font-serif); font-size: 1.8rem; margin-bottom: 0.5rem; color: var(--accent-gold);">Rezervasyon Talebi</h3>
-      <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.5rem;">narvenn.com ayrıcalıklı tatil teklifinizi almak için bilgilerinizi doldurun.</p>
+      <h3 style="font-family: var(--font-serif); font-size: 1.8rem; margin-bottom: 0.5rem; color: var(--accent-gold);">Kurumsal İletişim</h3>
+      <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.5rem;">Yatırım, iş birliği ve basın ilişkileri için mesajınızı iletin.</p>
 
-      <form id="reservationForm">
+      <form id="corporateForm">
         <div class="form-group">
-          <label>Adınız Soyadınız</label>
-          <input type="text" placeholder="Örn: Ahmet Yılmaz" required>
+          <label>Adınız Soyadınız / Kurum Adı</label>
+          <input type="text" placeholder="Örn: Mehmet Yılmaz - ABC Yatırım A.Ş." required>
         </div>
         <div class="form-group">
-          <label>Telefon Numaranız</label>
-          <input type="tel" placeholder="+90 5XX XXX XX XX" required>
+          <label>E-Posta Adresi</label>
+          <input type="email" placeholder="kurumsal@sirketiniz.com" required>
         </div>
         <div class="form-group">
-          <label>E-Posta Adresiniz</label>
-          <input type="email" placeholder="ahmet@example.com">
-        </div>
-        <div class="form-group">
-          <label>Tercih Edilen Oda Tipi</label>
+          <label>Konu</label>
           <select>
-            <option>Deluxe Termal Süit</option>
-            <option>Müstakil Orman Villası (2+1)</option>
-            <option>Royal Penthouse Spa Süit</option>
+            <option>İş Birliği & Yatırım</option>
+            <option>ATS Teknoloji Entegrasyonu</option>
+            <option>Basın & İletişim</option>
+            <option>Diğer</option>
           </select>
         </div>
+        <div class="form-group">
+          <label>Mesajınız</label>
+          <textarea rows="4" placeholder="Mesajınızı detaylandırın..."></textarea>
+        </div>
         <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; margin-top: 1rem;">
-          <i class="fa-solid fa-paper-plane"></i> Talebi Gönder
+          <i class="fa-solid fa-paper-plane"></i> Mesajı Gönder
         </button>
       </form>
+    </div>
+  </div>
+
+  <!-- Charter Document Modal -->
+  <div id="charterModal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <h3 style="font-family: var(--font-serif); font-size: 1.8rem; margin-bottom: 0.8rem; color: var(--accent-gold);">
+        <i class="fa-solid fa-file-contract"></i> Narvenn Holding Şirket Tüzüğü
+      </h3>
+      <div style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.7; max-height: 60vh; overflow-y: auto; padding-right: 0.5rem;">
+        <h4 style="color: var(--text-primary); margin-top: 1rem;">MADDE 1: ŞİRKETİN UNVANI VE AMACI</h4>
+        <p>Şirketin unvanı Narvenn Holding A.Ş.'dir. Şirketin amacı; teknoloji, ulaşım, gayrimenkul ve sürdürülebilir hizmet sektörlerinde yer alan iştirak ve markalarını yönetmek, stratejik planlamalarını gerçekleştirmek ve uluslararası kurumsal yönetim ilkelerine uygun faaliyet göstermektir.</p>
+        
+        <h4 style="color: var(--text-primary); margin-top: 1rem;">MADDE 2: MİSYON VE İLKELER</h4>
+        <p>Holding, yatırım yaptığı tüm iştiraklerde şeffaflık, iş etiği, sürdürülebilirlik ve insan odaklı yönetim tüzüğünü esas alır. Tüm iştirakler dijital dönüşüm ve çevreye saygı prensipleri çerçevesinde yönetilir.</p>
+
+        <h4 style="color: var(--text-primary); margin-top: 1rem;">MADDE 3: MARKA PORTFÖYÜ VE YÖNETİMİ</h4>
+        <p>Narvenn Holding şemsiyesi altındaki ATS (Araç & Sürücü Transfer Sistemi) dâhil tüm grup şirketleri, bağımsız operasyonel kabiliyet ile holding merkezi stratejik denetimine tabidir.</p>
+
+        <h4 style="color: var(--text-primary); margin-top: 1rem;">MADDE 4: ETİK VE ŞEFFAFLIK</h4>
+        <p>Yönetim Kurulu ve icra organları, tüm paydaşlara karşı tam şeffaflık ilkesini ve hesap verilebilirliği beyan eder.</p>
+      </div>
     </div>
   </div>
 
